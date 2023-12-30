@@ -1,4 +1,5 @@
-## Tworzenie nowego quizu
+Zalogowany użytkownik powinien mieć możliwość dodania nowego quizu. Quiz może się składać z dowolnej liczby pytań, a każde pytanie może mieć dowolną liczbę odpowiedzi. Dowolna może być również ilość odpowiedzi poprawnych (parametr ```is_correct```). Każde pytanie powinno mieć treść oraz może mieć dołączone zdjęcie. Przesyłanie zdjęć poprzez REST API jest złą praktyką dlatego też w requescie przekazywać będziemy jedynie link do zdjęcia (parametr ```image```).
+*TODO: znaleźć sposób na przekazywanie zdjęć z aplikacji frontowej do chmury*
 **Endpoint:** /api/quiz/add<br/>
 **Metoda:** POST<br/>
 **Request:**
