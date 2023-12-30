@@ -11,19 +11,19 @@ Pusty request
 {
   "quizes": [
     {
-      "id": id_quizu_1
+      "id": id_quizu_1,
       "title": "Tytuł quizu 1",
       "questions_number": "10",
       "created_at": "Data dodania"
     },
     {
-      "id": id_quizu_2
+      "id": id_quizu_2,
       "title": "Tytuł quizu 2",
       "questions_number": "8",
       "created_at": "30-12-2023"
     },
     {
-      "id": id_quizu_3
+      "id": id_quizu_3,
       "title": "Tytuł quizu 3",
       "questions_number": "5",
       "created_at": "30-12-2023"
