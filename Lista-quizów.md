@@ -31,4 +31,7 @@ Pusty request
   ]
 }
 ```
-
+**Uwaga** W nagłówku zapytania należy podać Bearer token, uzyskany przy logowaniu bez tego próba odpytania wątku skończy się błędem autoryzacji
+```
+Authorization: Bearer {token}
+```
