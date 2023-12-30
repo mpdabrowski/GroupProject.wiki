@@ -1,1 +1,0 @@
-Tutaj będą pojawiały się opisy działania poszczególnych elementów aplikacji.
